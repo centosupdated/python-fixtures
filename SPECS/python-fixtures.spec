@@ -1,10 +1,10 @@
 
 # See bootstrapping instructions in python-testtools spec file.
-%bcond bootstrap 1
+%bcond bootstrap 0
 
 Name:           python-fixtures
 Version:        4.2.2
-Release:        1.bootstrap%{?dist}
+Release:        1%{?dist}
 Summary:        Fixtures, reusable state for writing clean tests and more
 License:        Apache-2.0 OR BSD-3-Clause
 URL:            https://github.com/testing-cabal/fixtures
